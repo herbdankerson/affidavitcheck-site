@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AffidavitCheck — Sample Financial Affidavit Audit</title>
+<style>
+  @page { size: letter; margin: 0.9in; }
+  * { box-sizing: border-box; }
+  body { font: 11.5pt/1.5 Georgia, "Times New Roman", serif; color: #1a1d24;
+         max-width: 8in; margin: 0 auto; padding: 24px; }
+  header { border-bottom: 3px double #1a1d24; padding-bottom: 10px; margin-bottom: 18px; }
+  .brand { font: 700 25pt Georgia, serif; letter-spacing: .02em; }
+  .brand span { color: #8a1f1f; }
+  .tag { font-size: 9.5pt; color: #555; margin-top: 2px; }
+  .sample-banner { background: #8a1f1f; color: #fff; text-align: center;
+    font: 700 10pt Georgia; letter-spacing: .18em; padding: 6px; margin: 14px 0; }
+  .watermark { position: fixed; top: 42%; left: 8%; transform: rotate(-28deg);
+    font: 700 54pt Georgia; color: rgba(138,31,31,.07); pointer-events: none; z-index: 0; }
+  h1 { font-size: 15pt; margin: 22px 0 4px; }
+  h2 { font-size: 12.5pt; margin: 20px 0 6px; border-bottom: 1px solid #999;
+       padding-bottom: 3px; }
+  .meta { display: grid; grid-template-columns: auto 1fr; gap: 2px 14px; font-size: 10.5pt; }
+  .meta b { font-weight: 700; }
+  table { border-collapse: collapse; width: 100%; font-size: 10pt; margin: 8px 0; }
+  th, td { border: 1px solid #888; padding: 5px 7px; text-align: left; vertical-align: top; }
+  th { background: #eef0f3; font-size: 9.5pt; text-transform: uppercase; letter-spacing: .05em; }
+  td.n, th.n { text-align: right; font-variant-numeric: tabular-nums; }
+  .delta-bad { color: #8a1f1f; font-weight: 700; }
+  .finding { margin: 10px 0 14px; }
+  .finding b.fno { color: #8a1f1f; }
+  .cite { font-size: 9.5pt; color: #444; }
+  .limits { font-size: 9.5pt; color: #333; background: #f5f5f2; border: 1px solid #bbb;
+            padding: 10px 12px; }
+  .sig { margin-top: 26px; font-size: 10.5pt; }
+  footer { margin-top: 20px; border-top: 1px solid #999; padding-top: 6px;
+           font-size: 9pt; color: #666; }
+  .topnav { max-width: 8in; margin: 0 auto 10px; display: flex;
+            justify-content: space-between; align-items: baseline; gap: 10px;
+            font-size: 11pt; }
+  .topnav a { color: #8a1f1f; text-decoration: none; font-weight: 700; }
+  .engage { max-width: 8in; margin: 18px auto 0; border: 2.5px solid #8a1f1f;
+            background: rgba(138,31,31,.05); padding: 13px 17px; font-size: 12pt; }
+  .engage a { color: #8a1f1f; font-weight: 700; }
+  @media print { .no-print { display: none !important; } }
+  @media screen and (max-width: 560px) {
+    body { padding: 12px 10px; font-size: 10.5pt; }
+    .meta { grid-template-columns: 1fr; gap: 0; }
+    .meta b { margin-top: 6px; }
+    table { font-size: 8.5pt; }
+    th, td { padding: 4px 5px; }
+    .watermark { font: 700 30pt Georgia; top: 46%; }
+    h1 { font-size: 13.5pt; }
+  }
+</style>
+</head>
+<body>
+<div style="background:#22252a;color:#f4f5f2;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;font-size:13px;padding:9px 20px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;">
+  <span><b style="color:#fff;">Domain for sale:</b> AffidavitCheck.com is available for acquisition (domain only, Escrow.com transfer).</span>
+  <a href="./#acquire" style="background:#7d2027;color:#fff;text-decoration:none;padding:5px 12px;border-radius:4px;font-weight:600;font-size:12.5px;">Inquire &rarr;</a>
+</div>
+
+<div class="topnav no-print">
+  <a href="./">← AffidavitCheck</a>
+  <a href="sample-exhibits.html">Exhibit schedules →</a>
+</div>
+<div class="watermark">SAMPLE&nbsp;&middot;&nbsp;FICTITIOUS</div>
+
+<header>
+  <div class="brand">Affidavit<span>Check</span></div>
+  <div class="tag">Financial discovery analysis · Illustrative portfolio report</div>
+</header>
+
+<div class="sample-banner">SAMPLE REPORT — ALL PARTIES, ACCOUNTS, AND FIGURES ARE FICTITIOUS</div>
+
+<h1>Financial Affidavit Audit</h1>
+<div class="meta">
+  <b>Matter:</b><span><i>Marsh v. Marsh</i>, Family Division (fictitious)</span>
+  <b>Prepared for:</b><span>Counsel for Petitioner (engaging attorney)</span>
+  <b>Subject document:</b><span>Respondent's Financial Affidavit, sworn 2026-03-14</span>
+  <b>Records reviewed:</b><span>12 months of statements, three depository accounts (Ex. B, C, D); the affidavit (Ex. A)</span>
+  <b>Delivered:</b><span>2026-07-24 &nbsp;·&nbsp; Analyst: AffidavitCheck</span>
+</div>
+
+<h2>Executive Summary</h2>
+<p>Every figure on the sworn affidavit was traced against twelve months of the
+produced bank records. Three material discrepancies and one undisclosed account
+were found. Net effect: <b>stated income understates documented deposits by
+$1,293 per month ($15,517 annualized, −17.5%)</b>, one expense is overstated by
+$656 per month, and $14,950 moved through transfers the affidavit does not
+mention.</p>
+
+<h2>Findings</h2>
+
+<div class="finding">
+  <b class="fno">Finding 1 — Income understated $1,293/mo.</b>
+  Affidavit line 2 states gross monthly income of <b>$6,100</b>. The records show
+  26 biweekly payroll ACH credits ("GULFTECH LLC PAYROLL") averaging
+  <b>$3,412.19</b>, annualizing to <b>$88,717 = $7,393/mo</b>.
+  <div class="cite">Cites: Ex. B (Suncoast Bank ×4417) pp. 2–13, e.g. 2026-01-09 $3,406.11; 2026-01-23 $3,419.02; 2026-02-06 $3,415.87. Full 26-entry schedule at App. A-1 · Bates MARSH-B-000002–000013.</div>
+</div>
+
+<div class="finding">
+  <b class="fno">Finding 2 — Undisclosed account.</b>
+  Section 3 lists two depository accounts. The produced records show 14 transfers
+  totaling <b>$9,450</b> to <b>Coastline CU ×8825</b>, an account appearing nowhere
+  on the affidavit. The account was opened <b>2025-11-03</b> — 19 weeks before filing.
+  <div class="cite">Cites: Ex. B p. 10 (2025-11-04 transfer $500 "TO CCU 8825") · Bates MARSH-B-000010; Ex. C opening statement · Bates MARSH-C-000001; 14-transfer schedule at App. A-2.</div>
+</div>
+
+<div class="finding">
+  <b class="fno">Finding 3 — Housing expense overstated $656/mo.</b>
+  Affidavit line 22 claims rent of <b>$2,400/mo</b>. The records show a mortgage
+  autopay ("PNC LOAN PYMT") of <b>$1,743.51/mo</b>, twelve of twelve months, and
+  no rent payee.
+  <div class="cite">Cites: Ex. B pp. 2–13, 1st of each month, e.g. 2026-01-02 $1,743.51. Twelve-entry schedule at App. A-3 · Bates MARSH-B-000002–000013.</div>
+</div>
+
+<div class="finding">
+  <b class="fno">Finding 4 — Pre-filing cash and transfer pattern.</b>
+  Cash withdrawals averaged <b>$182.78/mo</b> (Mar–Nov 2025), then rose to
+  <b>$1,240/mo</b> (Dec 2025–Feb 2026), coinciding with eleven monthly Zelle
+  transfers of $500 to "M. Marsh" (<b>$5,500</b> total). Neither pattern is
+  reflected in the affidavit's expense schedule.
+  <div class="cite">Cites: Ex. B pp. 10–13; Zelle + cash schedules at App. A-4 · Bates MARSH-B-000010–000013.</div>
+</div>
+
+<h2>Reconciliation Table (affidavit vs. records)</h2>
+<table>
+  <tr><th>Affidavit line</th><th class="n">Stated</th><th class="n">Records</th><th class="n">Delta</th><th>Exhibit</th></tr>
+  <tr><td>2 — Gross monthly income</td><td class="n">$6,100.00</td><td class="n">$7,393.08</td><td class="n delta-bad">−$1,293.08</td><td>B / A-1</td></tr>
+  <tr><td>3 — Depository accounts</td><td class="n">2 listed</td><td class="n">3 documented</td><td class="n delta-bad">1 undisclosed</td><td>B, C / A-2</td></tr>
+  <tr><td>22 — Rent or mortgage</td><td class="n">$2,400.00</td><td class="n">$1,743.51</td><td class="n delta-bad">+$656.49</td><td>B / A-3</td></tr>
+  <tr><td>Sched. — transfers</td><td class="n">not reflected</td><td class="n">$14,950 (12 mo)</td><td class="n delta-bad">unexplained</td><td>B / A-2, A-4</td></tr>
+</table>
+
+<p style="margin:14px 0 0" class="no-print"><a href="sample-exhibits.html"
+   style="display:block;background:#8a1f1f;color:#fff;text-align:center;
+   font-weight:700;font-size:12.5pt;padding:12px 18px;text-decoration:none;
+   border:1px solid #8a1f1f">Open the Appendix — full schedules &amp;
+   Bates-stamped record pages, exhibit-ready&nbsp;→</a></p>
+
+<h2>Timeline of Note</h2>
+<table>
+  <tr><th>Date</th><th>Event</th><th>Cite</th></tr>
+  <tr><td>2025-11-03</td><td>Coastline CU ×8825 opened (undisclosed)</td><td>Ex. C p. 1</td></tr>
+  <tr><td>2025-12 → 2026-02</td><td>Cash withdrawals rise ~7× over trailing average</td><td>Ex. B pp. 9–14</td></tr>
+  <tr><td>2026-03-14</td><td>Financial affidavit sworn</td><td>Ex. A</td></tr>
+</table>
+
+<h2>Method &amp; Limitations</h2>
+<div class="limits">
+  Every line of the subject affidavit was traced to the produced records; every
+  deposit and withdrawal over the review period was classified; discrepancies of
+  $50/month or more are reported, each with its exhibit and page cite. Figures
+  are rounded to the cent as they appear in the records. This report is
+  <b>litigation support prepared at the direction of engaging counsel</b>. It is
+  not legal advice, not a CPA attestation or audit under professional auditing
+  standards, and the analyst is a non-testifying consultant. Conclusions are
+  limited to the documents provided; additional records may change them.
+</div>
+
+<div class="sig">
+  Respectfully submitted,<br><br>
+  <b>AffidavitCheck</b> — Litigation Support<br>
+  affidavitcheck.com
+</div>
+
+<footer>SAMPLE — fictitious matter prepared to demonstrate report format and depth. © AffidavitCheck.</footer>
+
+<div class="engage no-print">This is a fictitious portfolio sample.
+Client intake and payments are not enabled.
+<a href="https://askwigmore.com/">Explore the broader AskWigmore project →</a></div>
+</body>
+</html>
